@@ -273,8 +273,8 @@ importers:
         specifier: 1.5.0
         version: 1.5.0
       satori:
-        specifier: ^0.65.0
-        version: 0.65.0
+        specifier: ^0.66.0
+        version: 0.66.1
       shadcn-svelte:
         specifier: ^1.7.0
         version: 1.8.2(svelte@5.61.1(@typescript-eslint/types@8.76.0))
@@ -1844,8 +1844,8 @@ packages:
     resolution: {integrity: sha512-xal3CZX1Xlo/k4ApwCFrHVACi9fBqJ7V+mwhBsuf/1IOKbBy098Fex+Wa/5QMubw09pSZ/u8EY8PWgevJsXp1A==}
     engines: {node: '>=6'}
 
-  satori@0.65.0:
-    resolution: {integrity: sha512-4rq0Pz8SioO1S1fuKIWhuwTbG0R9l1ea6/H9w5JhzojXaoZRwIgp6U24edPr9J6fGMB96mvjZvt3l91VYD2gig==}
+  satori@0.66.1:
+    resolution: {integrity: sha512-A5xkc8bi2JPSqWZHTHflSotJWJeTSD4lwri0w+3sNrq1d6iHprNyxQOd/gyG/zjZC/hxmASctOrYRoMFb4hF5g==}
     engines: {node: '>=16'}
 
   semver@7.8.5:
@@ -3554,7 +3554,7 @@ snapshots:
     dependencies:
       mri: 1.2.0
 
-  satori@0.65.0:
+  satori@0.66.1:
     dependencies:
       '@shuding/opentype.js': 1.4.0-beta.0
       css-background-parser: 0.1.0
